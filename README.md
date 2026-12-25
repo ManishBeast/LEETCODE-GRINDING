@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0067-add-binary) |
 | [0149-max-points-on-a-line](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0380-insert-delete-getrandom-o1) |
 | [0412-fizz-buzz](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0412-fizz-buzz) |
@@ -979,4 +980,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
