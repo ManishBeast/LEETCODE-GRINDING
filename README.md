@@ -434,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/1140-stone-game-ii) |
@@ -539,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0226-invert-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/1202-smallest-string-with-swaps) |
@@ -597,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0226-invert-binary-tree) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0672-bulb-switcher-ii) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/1202-smallest-string-with-swaps) |
@@ -782,6 +785,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0191-number-of-1-bits) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0201-bitwise-and-of-numbers-range) |
 | [0371-sum-of-two-integers](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/3513-number-of-unique-xor-triplets-i) |
