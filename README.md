@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0149-max-points-on-a-line) |
+| [0152-maximum-product-subarray](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0209-minimum-size-subarray-sum) |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0132-palindrome-partitioning-ii](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0221-maximal-square) |
 | [0435-non-overlapping-intervals](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/ManishBeast/LEETCODE-GRINDING/tree/master/0486-predict-the-winner) |
